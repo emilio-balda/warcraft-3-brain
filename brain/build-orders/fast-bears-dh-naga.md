@@ -5,6 +5,7 @@ description: Default fast Tier 3 bear build with Demon Hunter and Naga Archers, 
 tags: [build-order, night-elf, fast-bears, naga, demon-hunter]
 logged: 2026-12-18
 opponent_race: any
+immutable: true
 generated: { by: claude-code/sonnet-5.5, at: 2026-12-18T00:00:00Z }
 sources:
   - id: warcraft-gym-fast-bears
