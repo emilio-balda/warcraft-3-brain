@@ -2,11 +2,9 @@
 type: Build Order
 title: "DH Naga -> Dryads + Bears"
 description: Harassment-oriented build with Demon Hunter and Naga Archers that transitions into Dryads and Bears, against Human or Undead.
-tags: [build-order, night-elf, dryads, bears, naga, demon-hunter]
+tags: [works, build-order, night-elf, dryads, bears, naga, demon-hunter]
 logged: 2026-12-18
 opponent_race: [human, undead]
-confidence: confirmed
-phase: early
 generated: { by: claude-code/sonnet-5.5, at: 2026-12-18T00:00:00Z }
 sources:
   - id: warcraft-gym-dryads-bears
