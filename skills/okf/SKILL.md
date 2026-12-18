@@ -55,6 +55,8 @@ link is still invalid and must be corrected before strict checks can pass.
 
 ## Maintain - keep a bundle in sync with reality
 
+**Immutable entries are off limits.** Before changing any concept, check its frontmatter for `immutable: true`. Do not edit, reformat, move, deprecate or delete such a concept during routine maintenance (daily or weekly passes). Report problems you find in it instead. Change it only when the user explicitly asks for that change. A concept with no `immutable` field counts as `immutable: false`. Bundles may define which concepts are always immutable in their conventions.
+
 1. Identify which concepts the change affects (search by `resource`, path, or
    topic). This bookkeeping is exactly what agents are good at — touch every
    affected file in one pass.

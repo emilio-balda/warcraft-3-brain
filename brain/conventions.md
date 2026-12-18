@@ -12,12 +12,13 @@ This bundle holds the owner's Warcraft 3 knowledge: build orders, counters to op
 
 # Extra frontmatter fields
 
-Warcraft 3 entries add these keys to the standard OKF frontmatter. Both are optional.
+Warcraft 3 entries add these keys to the standard OKF frontmatter. All are optional except where a rule below says otherwise.
 
 | Field | Values | Meaning |
 |-------|--------|---------|
 | `logged` | `YYYY-MM-DD` | Date the owner logged the thought. |
 | `opponent_race` | `human`, `orc`, `undead`, `night-elf`, `random`, `any` | Race the entry applies against. Use a list, e.g. `[human, undead]`, for several. |
+| `immutable` | `true`, `false` | Guards the entry against routine maintenance. Absent means `false`. See [Immutable entries](#immutable-entries). |
 
 The game patch and game phase are deliberately not tracked.
 
@@ -28,6 +29,7 @@ The `type` field says what kind of entry it is. Types are not a fixed list: add 
 - `Build Order`: a build the owner plays, with its variations.
 - `Counter`: a known way to beat a specific opponent strategy.
 - `Idea`: something the owner thinks should work but has not tested.
+- `Experience`: something that happened to the owner in a specific game and that they did not know how to handle. Logged once as a chronological event, to be dealt with later.
 
 When an idea is tested, change its `type` (for example from `Idea` to `Counter`) and update the entry; do not move the file. This is separate from OKF `status` and `verified`.
 
@@ -37,12 +39,29 @@ Folders are not a fixed taxonomy; add or rename them when it helps. Starting lay
 
 - `build-orders/`: the base Night Elf builds and their situational variations.
 - `counters/`: how to beat specific opponent strategies, grouped by opponent race.
+- `experiences/`: the owner's logged game experiences, one entry per event. Always immutable.
 - `heroes/`, `units/`, `mechanics/`: reference knowledge such as creeping, upkeep and micro.
 - `inbox/`: optional place for unstructured dumps, to be organized into concepts later.
 
 Ideas live in the folder that matches their topic, with `type: Idea`, not in a separate folder.
 
+# Immutable entries
+
+An entry with `immutable: true` is guaranteed not to change during routine maintenance (the daily and weekly passes).
+
+- Always immutable: every `Build Order` entry and every entry under `experiences/`. Set `immutable: true` when creating one.
+- Maintenance must not edit, reformat, merge, split, move, rename, deprecate or delete an immutable entry. That includes the body, frontmatter, `generated` and `tags`.
+- Maintenance may still link to an immutable entry from other entries and list it in `index.md`. An `index.md` is generated and is not itself immutable.
+- Only change an immutable entry when the owner explicitly asks for that change. Then edit only what they asked for.
+- When a maintenance pass finds something wrong or outdated in an immutable entry, report it to the owner instead of fixing it.
+- The owner may set `immutable: true` on any other entry to protect it.
+
+# Experiences
+
+Each file in `experiences/` records one event, so it is a chronological log and not a knowledge article. Use `type: Experience`, `immutable: true` and `logged: YYYY-MM-DD`, and add `opponent_race` when it is known. Keep the owner's own account of what happened and do not add advice or conclusions. When the owner later works out how to handle the situation, they record that in a separate `Counter` or `Idea` entry that links back to the experience.
+
 # Working rules
 
 - Only the owner confirms a concept. Do not add `verified` unless the owner explicitly confirms it.
+- Respect the [immutable entries](#immutable-entries) rule in every maintenance pass.
 - Keep raw thoughts faithful to what the owner said; do not present an `Idea` as established fact.

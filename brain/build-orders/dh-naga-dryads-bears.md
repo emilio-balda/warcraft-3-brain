@@ -5,6 +5,7 @@ description: Harassment-oriented build with Demon Hunter and Naga Archers that t
 tags: [build-order, night-elf, dryads, bears, naga, demon-hunter]
 logged: 2026-12-18
 opponent_race: [human, undead]
+immutable: true
 generated: { by: claude-code/sonnet-5.5, at: 2026-12-18T00:00:00Z }
 sources:
   - id: warcraft-gym-dryads-bears
