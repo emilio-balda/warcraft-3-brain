@@ -1,7 +1,7 @@
 ---
 type: Convention
 title: Warcraft 3 brain conventions
-description: Frontmatter fields, status tags and folder layout used for Warcraft 3 knowledge in this bundle.
+description: Frontmatter fields, entry types and folder layout used for Warcraft 3 knowledge in this bundle.
 tags: [conventions, warcraft-3]
 generated: { by: claude-code/sonnet-5.5, at: 2026-12-18T00:00:00Z }
 ---
@@ -21,16 +21,15 @@ Warcraft 3 entries add these keys to the standard OKF frontmatter. Both are opti
 
 The game patch and game phase are deliberately not tracked.
 
-# Status tags
+# Types
 
-Every entry carries exactly one of these in `tags`, saying how well the owner has tested it:
+The `type` field says what kind of entry it is. Types are not a fixed list: add a new one whenever an entry does not fit an existing one. Starting types:
 
-- `untested`: an idea the owner thinks should work but has not tried.
-- `testing`: being tried in games, no verdict yet.
-- `works`: tried and it works; the owner relies on it.
-- `doesnt-work`: tried and it failed. Keep the entry so the mistake is not repeated.
+- `Build Order`: a build the owner plays, with its variations.
+- `Counter`: a known way to beat a specific opponent strategy.
+- `Idea`: something the owner thinks should work but has not tested.
 
-When an idea is tested, update the same entry and swap the tag. Do not move the file. This is separate from OKF `status` and `verified`.
+When an idea is tested, change its `type` (for example from `Idea` to `Counter`) and update the entry; do not move the file. This is separate from OKF `status` and `verified`.
 
 # Folders
 
@@ -41,9 +40,9 @@ Folders are not a fixed taxonomy; add or rename them when it helps. Starting lay
 - `heroes/`, `units/`, `mechanics/`: reference knowledge such as creeping, upkeep and micro.
 - `inbox/`: optional place for unstructured dumps, to be organized into concepts later.
 
-Untested ideas live in the folder that matches their topic, tagged `untested`, not in a separate folder.
+Ideas live in the folder that matches their topic, with `type: Idea`, not in a separate folder.
 
 # Working rules
 
 - Only the owner confirms a concept. Do not add `verified` unless the owner explicitly confirms it.
-- Keep raw thoughts faithful to what the owner said; do not present an `untested` idea as established fact.
+- Keep raw thoughts faithful to what the owner said; do not present an `Idea` as established fact.
