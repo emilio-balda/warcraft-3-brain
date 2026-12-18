@@ -2,7 +2,10 @@
 okf_version: "0.2"
 ---
 
+# Convention
+
+* [Warcraft 3 brain conventions](conventions.md) - Frontmatter fields, entry types and folder layout used for Warcraft 3 knowledge in this bundle.
+
 # Subdirectories
 
-* [decisions](decisions/index.md) - Store agent memories as linked Markdown concepts with YAML frontmatter.
-* [projects](projects/index.md) - A vendor-neutral repository where coding agents store durable memories as OKF concepts.
+* [build-orders](build-orders/index.md) - Contains 2 indexed items.
