@@ -17,7 +17,7 @@ Warcraft 3 entries add these keys to the standard OKF frontmatter.
 | Field | Values | Meaning |
 |-------|--------|---------|
 | `logged` | `YYYY-MM-DD` | Date the owner logged the thought. |
-| `opponent_race` | `human`, `orc`, `undead`, `night-elf`, `random`, `any` | Race the entry applies against. |
+| `opponent_race` | `human`, `orc`, `undead`, `night-elf`, `random`, `any` | Race the entry applies against. Use a list, e.g. `[human, undead]`, for several. |
 | `confidence` | `idea`, `testing`, `confirmed`, `refuted` | How well the owner has validated it. Separate from OKF `status` and `verified`. |
 | `phase` | `early`, `mid`, `late`, `any` | Game phase the entry applies to. |
 | `map` | free text | Optional. Only when the entry depends on a map. |
