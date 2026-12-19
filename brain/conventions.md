@@ -27,6 +27,7 @@ The game patch and game phase are deliberately not tracked.
 The `type` field says what kind of entry it is. Types are not a fixed list: add a new one whenever an entry does not fit an existing one. Starting types:
 
 - `Build Order`: a build the owner plays, with its variations.
+- `Opponent Strategy`: what an opponent does and wants to achieve, kept separate from the answers to it. Counters link to it, and it links to its counters.
 - `Counter`: a known way to beat a specific opponent strategy.
 - `Idea`: something the owner thinks should work but has not tested.
 - `Experience`: something that happened to the owner in a specific game and that they did not know how to handle. Logged once as a chronological event, to be dealt with later.
@@ -38,7 +39,8 @@ When an idea is tested, change its `type` (for example from `Idea` to `Counter`)
 Folders are not a fixed taxonomy; add or rename them when it helps. Starting layout:
 
 - `build-orders/`: the base Night Elf builds and their situational variations.
-- `counters/`: how to beat specific opponent strategies, grouped by opponent race.
+- `opponent-strategies/`: descriptions of opponent strategies. They explain what the opponent does and wants, not how to beat it.
+- `counters/`: how to beat specific opponent strategies, grouped by opponent race. Each counter links to the strategy it answers.
 - `experiences/`: the owner's logged game experiences, one entry per event. Always immutable.
 - `heroes/`, `units/`, `mechanics/`: reference knowledge such as creeping, upkeep and micro.
 - `inbox/`: optional place for unstructured dumps, to be organized into concepts later.
@@ -63,5 +65,6 @@ Each file in `experiences/` records one event, so it is a chronological log and 
 # Working rules
 
 - Only the owner confirms a concept. Do not add `verified` unless the owner explicitly confirms it.
+- Keep opponent strategies and their counters in separate entries that cite each other. Extra material such as micro or late-game mechanics against a strategy goes in its own entry and links to both.
 - Respect the [immutable entries](#immutable-entries) rule in every maintenance pass.
 - Keep raw thoughts faithful to what the owner said; do not present an `Idea` as established fact.
