@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-20
+* **Creation**: Added the early-game game plans [Human](/game-plans/human-early-game.md), [Orc](/game-plans/orc-early-game.md), [Undead](/game-plans/undead-early-game.md) and [Night Elf](/game-plans/night-elf-early-game.md).
+* **Update**: Added the `Game Plan` type, the `game-plans/` folder and the rule that counters are only for cheese strategies — [conventions](/conventions.md).
+
 ## 2026-12-19
 * **Creation**: Added the [Dark Ranger Tower Rush](/opponent-strategies/dark-ranger-tower-rush.md) opponent strategy and its counters [as Human](/counters/human/dark-ranger-tower-rush.md) and [as Undead](/counters/undead/dark-ranger-tower-rush.md).
 * **Update**: Added the `Opponent Strategy` type, the `opponent-strategies/` folder and the rule to keep strategies and counters separate — [conventions](/conventions.md).
