@@ -18,9 +18,12 @@ The owner's rough way of playing against any strategy in the [Tier 2 Push](/stra
 2. Play defensively and hold while waiting for bears. You cannot harass an opponent who is building an army for a tier 2 push, so do not try.
 3. Once you have bears, win: your tier 3 unit is better than their tier 2 unit.
 
-# Exception: creeping Paladin Rifles
+# Exception: ranged armies (Rifles and Headhunters)
 
-If the Human is creeping for a [Paladin Rifles push](/opponent-strategies/paladin-rifles-tier-2-push.md), kill as many Rifles as you can during tier 1 and do not wait for the Naga. The push is a tier 2 push, so the fewer Rifles it has the weaker it is.
+If the opponent is massing Rifles or Headhunters, harass instead of only defending. Archers are good against these units, so try to kill as many of them as you can during tier 1 and do not wait for the Naga. The fewer of them there are, the weaker the push, whether it turns out to be a tier 2 or a tier 3 push. This applies for example when the Human is creeping for a [Paladin Rifles push](/opponent-strategies/paladin-rifles-tier-2-push.md).
+
+- With a Farseer it is harder, but you can burn his mana and then still kill the units.
+- Against mostly melee units (such as Grunts) non-stop harassment is harder. At some point fall back to creeping.
 
 # Contrast
 

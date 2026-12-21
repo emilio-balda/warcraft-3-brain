@@ -18,6 +18,10 @@ The owner's rough way of playing against any strategy in the [Tier 3 Push](/stra
 2. Delay the push by killing the units that build it, such as acolytes in the base.
 3. Make it weaker by killing army early, so that army is not part of the final push.
 
+# Headhunters, whichever push it is
+
+Kill Headhunters early whether the push turns out to be tier 2 or tier 3, so they are not in either. The same goes for Rifles. Archers are good against them. With a Farseer, burn his mana first. If the opponent has mostly melee units, constant harassment is harder and you fall back to creeping at some point. See the [tier 2 plan](/game-plans/vs-tier-2-push.md#exception-ranged-armies-rifles-and-headhunters).
+
 # Per matchup
 
 - Against Undead, kill as many ghouls and fiends as possible, and kill acolytes in the base to delay [Destroyers](/opponent-strategies/destroyers-tier-3-push.md).

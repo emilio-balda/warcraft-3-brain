@@ -12,7 +12,7 @@ generated: { by: claude-code/sonnet-5.5, at: 2026-12-21T00:00:00Z }
 
 The Orc opponent masses Grunts and pushes at tier 2. The most common version, in the owner's experience, uses the Farseer; it can also be done with the Blademaster.
 
-If the opponent is massing Grunts it is definitely a tier 2 push. If they are massing Headhunters instead, it could be a Firelord tier 2 push or a [tier 3 push](/strategy-archetypes/tier-3-push.md), and it is not easy to tell which.
+If the opponent is massing Grunts it is definitely a tier 2 push. If they are massing Headhunters instead, it could be a Firelord tier 2 push or a [tier 3 push](/strategy-archetypes/tier-3-push.md), and it is not easy to tell which. Either way, kill the Headhunters early. Against a Farseer, burn his mana first to make that possible.
 
 # Archetype
 

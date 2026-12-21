@@ -21,4 +21,4 @@ A strategy archetype groups legitimate (non-cheese) opponent strategies that cal
 
 # Telling it apart from a tier 3 push
 
-If the opponent is massing Grunts, it is definitely a tier 2 push. If they are massing Headhunters it is not easy to tell: it could be a Firelord tier 2 push or a [Tier 3 Push](/strategy-archetypes/tier-3-push.md). The answers are opposite (defend versus harass), so scouting which one it is matters.
+If the opponent is massing Grunts, it is definitely a tier 2 push. If they are massing Headhunters it is not easy to tell: it could be a Firelord tier 2 push or a [Tier 3 Push](/strategy-archetypes/tier-3-push.md). The base plans are opposite (defend versus harass), but this ambiguity does not need resolving early: whichever push it is, kill the Headhunters (and Rifles) early with Archers so they are not part of it. See the [tier 2 game plan](/game-plans/vs-tier-2-push.md#exception-ranged-armies-rifles-and-headhunters).

@@ -19,4 +19,4 @@ A strategy archetype groups legitimate (non-cheese) opponent strategies that cal
 
 # Telling it apart from a tier 2 push
 
-See [Tier 2 Push](/strategy-archetypes/tier-2-push.md): a Headhunter army can be either, and the plans are opposite.
+See [Tier 2 Push](/strategy-archetypes/tier-2-push.md): a Headhunter army can be either. Kill the Headhunters early in both cases, see the [tier 3 game plan](/game-plans/vs-tier-3-push.md#headhunters-whichever-push-it-is).
