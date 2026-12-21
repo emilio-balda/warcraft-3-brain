@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-21
+* **Creation**: Added the [Tier 2 Push](/strategy-archetypes/tier-2-push.md) and [Tier 3 Push](/strategy-archetypes/tier-3-push.md) strategy archetypes, their game plans [against a tier 2 push](/game-plans/vs-tier-2-push.md) and [against a tier 3 push](/game-plans/vs-tier-3-push.md), and six member opponent strategies in [opponent-strategies](/opponent-strategies/index.md).
+* **Update**: Added the `Strategy Archetype` type, the `strategy-archetypes/` folder and the archetype linking rule — [conventions](/conventions.md).
+
 ## 2026-12-20
 * **Creation**: Added the early-game game plans [Human](/game-plans/human-early-game.md), [Orc](/game-plans/orc-early-game.md), [Undead](/game-plans/undead-early-game.md) and [Night Elf](/game-plans/night-elf-early-game.md).
 * **Update**: Added the `Game Plan` type, the `game-plans/` folder and the rule that counters are only for cheese strategies — [conventions](/conventions.md).
