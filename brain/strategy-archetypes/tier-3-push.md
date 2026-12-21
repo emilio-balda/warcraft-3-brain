@@ -1,7 +1,7 @@
 ---
 type: Strategy Archetype
 title: Tier 3 Push
-description: Legitimate opponent strategies that build up to tier 3 units and push once they arrive, answered by harassing to delay the push or thin the army.
+description: Legitimate opponent strategies that build up to tier 3 units and push once they arrive, answered by continuing to harass through tier 2 to delay the push or thin the army.
 tags: [strategy-archetype, tier-3-push, push]
 logged: 2026-12-21
 opponent_race: any
@@ -19,4 +19,4 @@ A strategy archetype groups legitimate (non-cheese) opponent strategies that cal
 
 # Telling it apart from a tier 2 push
 
-See [Tier 2 Push](/strategy-archetypes/tier-2-push.md): a Headhunter army can be either. Kill the Headhunters early in both cases, see the [tier 3 game plan](/game-plans/vs-tier-3-push.md#headhunters-whichever-push-it-is).
+See [Tier 2 Push](/strategy-archetypes/tier-2-push.md): a Headhunter army can be either. Kill the Headhunters early in both cases, see the [tier 3 game plan](/game-plans/vs-tier-3-push.md#headhunters-and-other-ranged-units).

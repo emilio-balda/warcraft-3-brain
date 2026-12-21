@@ -2,7 +2,7 @@
 
 ## 2026-12-21
 * **Creation**: Added the [Tier 2 Push](/strategy-archetypes/tier-2-push.md) and [Tier 3 Push](/strategy-archetypes/tier-3-push.md) strategy archetypes, their game plans [against a tier 2 push](/game-plans/vs-tier-2-push.md) and [against a tier 3 push](/game-plans/vs-tier-3-push.md), and six member opponent strategies in [opponent-strategies](/opponent-strategies/index.md).
-* **Update**: Recorded that against Headhunters or Rifles you harass and kill them early whichever push it is, burning the Farseer's mana first, and fall back to creeping against melee armies — [tier 2 plan](/game-plans/vs-tier-2-push.md), [tier 3 plan](/game-plans/vs-tier-3-push.md).
+* **Update**: Reframed the push game plans: Night Elf always harasses in the early game, and the real choice at tier 2 (second hero) is to keep harassing with the Naga versus shop, Tinker and creeping near the base. Also recorded that Headhunters and Rifles should be killed early either way, burning the Farseer's mana first, falling back to creeping against melee armies — [tier 2 plan](/game-plans/vs-tier-2-push.md), [tier 3 plan](/game-plans/vs-tier-3-push.md).
 * **Update**: Added the `Strategy Archetype` type, the `strategy-archetypes/` folder and the archetype linking rule — [conventions](/conventions.md).
 
 ## 2026-12-20
