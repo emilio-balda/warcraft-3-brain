@@ -11,5 +11,5 @@ okf_version: "0.2"
 * [build-orders](build-orders/index.md) - Contains 2 indexed items.
 * [counters](counters/index.md) - Contains 2 indexed items.
 * [game-plans](game-plans/index.md) - Contains 6 indexed items.
-* [opponent-strategies](opponent-strategies/index.md) - Contains 7 indexed items.
+* [opponent-strategies](opponent-strategies/index.md) - Contains 8 indexed items.
 * [strategy-archetypes](strategy-archetypes/index.md) - Contains 2 indexed items.
