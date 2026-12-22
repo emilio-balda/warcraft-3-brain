@@ -10,7 +10,7 @@ generated: { by: claude-code/sonnet-5.6, at: 2026-12-22T00:00:00Z }
 
 # Overview
 
-A classic Orc strategy that the owner finds very troublesome and considers a cheese. The Orc builds no barracks, so there is no army at the beginning.
+A classic Orc strategy that the owner finds very troublesome and considers a cheese. It is very hard for Night Elf to play against. The Orc builds no barracks, so there is no army at the beginning.
 
 # How it goes
 
