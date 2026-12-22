@@ -6,4 +6,5 @@
 * [Farseer Grunts Tier 2 Push](farseer-grunts-tier-2-push.md) - Orc tier 2 push with massed Grunts behind a Farseer, or a Blademaster.
 * [Mass Huntress Tier 2 Push](mass-huntress-tier-2-push.md) - Night Elf opponent masses Huntresses at tier 2 and pushes before the owner has tier 3.
 * [Mirror Image Blademaster Headhunters into Berserkers Push](mirror-image-blademaster-berserkers-push.md) - Greedy Orc tier 3 push with a Mirror Image Blademaster and Headhunters that wait to become Berserkers before pushing.
+* [Orc No Barracks Mass Air](orc-no-barracks-mass-air.md) - Orc cheese with no barracks, where a Windwalk Blademaster harasses alone behind many towers and later mass air units kill buildings and workers without ever taking a fight.
 * [Paladin Rifles Tier 2 Push](paladin-rifles-tier-2-push.md) - Human tier 2 push with the Paladin and Rifles, with some casters; can also be played with the Archmage.
