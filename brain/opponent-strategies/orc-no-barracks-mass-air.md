@@ -21,3 +21,7 @@ A classic Orc strategy that the owner finds very troublesome and considers a che
 # What the opponent wants
 
 The community term for this is "laming", and the strategy is known as "no barracks mass air". The Orc wants to lame the owner: never take a fight, only kill buildings or workers, leave when the owner's army arrives, and repeat this non-stop.
+
+# Counter
+
+[Countering Orc No Barracks Mass Air](/counters/orc/no-barracks-mass-air.md).
