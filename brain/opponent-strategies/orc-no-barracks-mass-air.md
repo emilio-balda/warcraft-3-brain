@@ -25,3 +25,5 @@ The community term for this is "laming", and the strategy is known as "no barrac
 # Counter
 
 [Countering Orc No Barracks Mass Air](/counters/orc/no-barracks-mass-air.md).
+
+Untested alternative: [Archer Push Against Orc No Barracks Mass Air](/counters/orc/no-barracks-mass-air-archer-push.md).
