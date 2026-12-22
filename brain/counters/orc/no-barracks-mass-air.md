@@ -16,7 +16,7 @@ The owner's way of beating [Orc No Barracks Mass Air](/opponent-strategies/orc-n
 
 1. Never attack the Orc base. The towers are useless if the owner never goes there.
 2. Creep.
-3. At tier 2, split the army: keep some for creeping and leave 5 Archers at home against the air harass that is coming.
+3. At tier 2, split the army: only a small portion goes creeping, and 5 Archers stay at home against the air harass that is coming.
 4. Never go above 50 population. The Orc will not take a fight, so a big army is not needed, and the money piles up.
 5. Tier up to tier 3 and get Orb of Venom very quickly to deal with the air army.
 
@@ -28,7 +28,8 @@ The owner's way of beating [Orc No Barracks Mass Air](/opponent-strategies/orc-n
 # Creeping and defending
 
 - Creep mostly to level the Pandaren.
-- One hero can stay home to defend. What the owner does is take 3 Bears and both heroes to creep, with all the Archers and maybe the Dryads at home.
+- In the late game, only 3 Bears and the 2 heroes are needed to creep. The rest, such as the Archers and maybe the Dryads, stays at home to defend.
+- Alternatively, one hero can stay home to defend.
 - If something happens, use the staves to send the heroes quickly back to base.
 
 # Never let the Orc expand
