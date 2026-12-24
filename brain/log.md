@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-24
+* **Creation**: Added the [Night Elf Pandaren Staff Laming](/opponent-strategies/night-elf-pandaren-staff-laming.md) cheese opponent strategy, with no counter yet.
+* **Creation**: Logged the [experience of being lamed with Pandaren and staves](/experiences/2026-12-23-night-elf-mirror-pandaren-staff-laming.md) in the Night Elf mirror.
+
 ## 2026-12-22
 * **Creation**: Added the [Orc No Barracks Mass Air](/opponent-strategies/orc-no-barracks-mass-air.md) cheese opponent strategy.
 * **Creation**: Added the [counter to Orc No Barracks Mass Air](/counters/orc/no-barracks-mass-air.md).
