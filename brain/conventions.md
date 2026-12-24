@@ -3,7 +3,7 @@ type: Convention
 title: Warcraft 3 brain conventions
 description: Frontmatter fields, entry types and folder layout used for Warcraft 3 knowledge in this bundle.
 tags: [conventions, warcraft-3]
-generated: { by: claude-code/sonnet-5.5, at: 2026-12-18T00:00:00Z }
+generated: { by: claude-code/2.1.358, at: 2026-12-24T00:00:00Z }
 ---
 
 # Overview
@@ -64,7 +64,9 @@ An entry with `immutable: true` is guaranteed not to change during routine maint
 
 # Experiences
 
-Each file in `experiences/` records one event, so it is a chronological log and not a knowledge article. Use `type: Experience`, `immutable: true` and `logged: YYYY-MM-DD`, and add `opponent_race` when it is known. Keep the owner's own account of what happened and do not add advice or conclusions. When the owner later works out how to handle the situation, they record that in a separate `Counter` or `Idea` entry that links back to the experience.
+Each file in `experiences/` records one event, so it is a chronological log and not a knowledge article. Use `type: Experience`, `immutable: true` and `logged: YYYY-MM-DD`, and add `opponent_race` when it is known. Keep the owner's own account of what happened and do not add advice or conclusions. When the owner later works out how to handle the situation, they record that in a separate `Counter`, `Game Plan` or `Idea` entry that links back to the experience.
+
+An experience is pending until a `Counter` or `Game Plan` entry links to it. To list what is still unsolved, list the experiences that have no such link, and mention any untested `Idea` that already links to one.
 
 # Working rules
 
