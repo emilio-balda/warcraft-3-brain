@@ -1,6 +1,8 @@
 # Directory Update Log
 
 ## 2026-12-24
+* **Creation**: Logged the [experience of a hidden Human Naga and militia rush on Springtime](/experiences/2026-12-24-human-naga-militia-rush-springtime.md), with no solution yet.
+* **Update**: Defined when an experience is still pending — [conventions](/conventions.md).
 * **Creation**: Added the [Night Elf Pandaren Staff Laming](/opponent-strategies/night-elf-pandaren-staff-laming.md) cheese opponent strategy, with no counter yet.
 * **Creation**: Logged the [experience of being lamed with Pandaren and staves](/experiences/2026-12-23-night-elf-mirror-pandaren-staff-laming.md) in the Night Elf mirror.
 
